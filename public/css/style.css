@@ -1,0 +1,236 @@
+/* font google */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Graduate&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+body.dark-mode {
+    background: rgba(33, 35, 48, 0.9);
+}
+
+body.dark-mode nav,
+body.dark-mode .navbar {
+    background-color: #1a1a1a !important;
+    color: #f1f1f1 !important;
+}
+
+body.dark-mode .navbar a {
+    color: #f1f1f1 !important;
+}
+
+/* container kalender */
+body.dark-mode .fc {
+    background: #1a1a1a !important;
+    color: #eaeaea !important;
+}
+
+/* header hari (Sun Mon dst) */
+body.dark-mode .fc-col-header-cell {
+    background: #222 !important;
+    color: #fff !important;
+}
+
+/* cell tanggal */
+body.dark-mode .fc-daygrid-day {
+    background: #1e1e1e !important;
+}
+
+/* garis tabel */
+/* body.dark-mode .fc-theme-standard td,
+body.dark-mode .fc-theme-standard th {
+    border-color: #333 !important;
+} */
+
+/* angka tanggal */
+body.dark-mode .fc-daygrid-day-number {
+    color: #eaeaea !important;
+}
+
+/* hari ini */
+body.dark-mode .fc-day-today {
+    background: #2a2a2a !important;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+/* mobile version */
+@media (min-width: 576px) {
+    #calendar {
+        max-width: 5000px;
+        margin: 30px auto;
+        padding: 10px;
+        background: white;
+        border-radius: 10px;
+        min-height: 700px; /* wajib supaya tidak kosong */
+    }
+
+    .nav-item .nav-link {
+        background-color: rgba(33, 35, 48, 0.9);
+        color: aliceblue !important;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        transition:
+            background-color 0.3s ease,
+            color 0.3s ease,
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+
+    .nav-item .nav-link:hover {
+        background-color: rgba(33, 35, 48, 0.9);
+        color: aliceblue;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+
+        transform: translateY(-3px); /* naik dikit */
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    #login-pages {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .bungkus-login {
+        max-width: 400px;
+        margin: auto;
+        padding: 5%;
+        border-radius: 25px;
+        background-color: aliceblue;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        margin-bottom: 5%;
+    }
+
+    .bungkus-login p {
+        color: rgb(180, 13, 13);
+        text-align: center;
+    }
+
+    .bungkus-login .info {
+        text-align: center !important;
+        font-size: 0.9rem;
+        color: #aaa;
+    }
+
+    .logo_big {
+        text-align: center;
+    }
+
+    .logo_big img {
+        width: 50%;
+        height: auto;
+    }
+
+    /* KECILIN SEL TANGGAL */
+    .fc .fc-daygrid-day-frame {
+        min-height: 55px !important;
+        padding: 2px !important;
+    }
+
+    /* KECILIN AREA ISI DALAM SEL */
+    .fc .fc-daygrid-day-top {
+        padding: 30px !important;
+    }
+
+    /* HAPUS RUANG KOSONG EVENT */
+    .fc .fc-daygrid-day-events {
+        margin-top: 0 !important;
+        min-height: 0 !important;
+    }
+
+    .app-footer {
+        text-align: center;
+        padding: 12px 0;
+        font-size: 14px;
+        color: #666;
+        background: #f8f9fa;
+        border-top: 1px solid #ddd;
+    }
+
+    /* dark mode */
+    body.dark-mode .app-footer {
+        background: #1a1a1a;
+        color: #aaa;
+        border-top: 1px solid #333;
+    }
+
+    .fixed-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+
+        text-align: center;
+        padding: 10px 0;
+        font-size: 14px;
+
+        background: #f8f9fa;
+        color: #666;
+        border-top: 1px solid #ddd;
+        z-index: 999;
+    }
+
+    /* dark mode */
+    body.dark-mode .fixed-footer {
+        background: #1a1a1a;
+        color: #aaa;
+        border-top: 1px solid #333;
+    }
+}
+
+@media (max-width: 768px) {
+    #calendar {
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        min-height: 700px; /* wajib supaya tidak kosong */
+    }
+
+    .nav-item .nav-link {
+        background-color: rgba(33, 35, 48, 0.9);
+        color: aliceblue;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+        transition:
+            background-color 0.3s ease,
+            color 0.3s ease,
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+
+    .nav-item .nav-link:hover {
+        background-color: rgba(33, 35, 48, 0.9);
+        color: aliceblue;
+        font-family: "Graduate", serif;
+        font-weight: 400;
+
+        transform: translateY(-3px); /* naik dikit */
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    #login-pages {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .bungkus-login {
+        max-width: 400px;
+        margin: auto;
+        padding: 5%;
+        border-radius: 25px;
+        background-color: aliceblue;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .logo_big {
+        text-align: center;
+    }
+
+    .logo_big img {
+        width: 50%;
+        height: auto;
+    }
+}
